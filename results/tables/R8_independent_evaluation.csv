@@ -1,0 +1,417 @@
+week_origin_day,model,trained_on,truth,shelf_life_days,cost_at_critical_ratio,cost_best_level_ex_post,order_level_from_previous_week,cost_level_from_previous_week
+69,ETS,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.2025,0.1848,,
+69,ETS,Recovered demand,Recovered demand (proposed method),1,0.187,0.187,,
+69,ETS,Recovered demand,Recovered demand (proposed method),2,0.1148,0.0951,,
+69,ETS,Recovered demand,Recovered demand (proposed method),3,0.109,0.0772,,
+69,ETS,Recovered demand,Recorded sales (lower bound),1,0.2108,0.1957,,
+69,ETS,Recovered demand,Recorded sales (lower bound),2,0.095,0.0899,,
+69,ETS,Recovered demand,Recorded sales (lower bound),3,0.0822,0.0693,,
+69,ETS,Recovered demand,Recovered by uniform-hour projection,1,0.1952,,,
+69,ETS,Recovered demand,Recovered by uniform-hour projection,2,0.129,,,
+69,ETS,Recovered demand,Recovered by uniform-hour projection,3,0.1236,,,
+69,ETS,Recovered demand,Recovered by rolling median,1,0.1657,,,
+69,ETS,Recovered demand,Recovered by rolling median,2,0.0833,,,
+69,ETS,Recovered demand,Recovered by rolling median,3,0.077,,,
+76,ETS,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1908,0.1733,0.4,0.1733
+76,ETS,Recovered demand,Recovered demand (proposed method),1,0.1711,0.1711,0.5,0.1711
+76,ETS,Recovered demand,Recovered demand (proposed method),2,0.1051,0.0856,0.7,0.0856
+76,ETS,Recovered demand,Recovered demand (proposed method),3,0.1004,0.0704,0.8,0.0704
+76,ETS,Recovered demand,Recorded sales (lower bound),1,0.2008,0.1824,0.4,0.1824
+76,ETS,Recovered demand,Recorded sales (lower bound),2,0.0865,0.0831,0.6,0.0831
+76,ETS,Recovered demand,Recorded sales (lower bound),3,0.075,0.0656,0.7,0.0656
+76,ETS,Recovered demand,Recovered by uniform-hour projection,1,0.1801,,,
+76,ETS,Recovered demand,Recovered by uniform-hour projection,2,0.1208,,,
+76,ETS,Recovered demand,Recovered by uniform-hour projection,3,0.1165,,,
+76,ETS,Recovered demand,Recovered by rolling median,1,0.1537,,,
+76,ETS,Recovered demand,Recovered by rolling median,2,0.0753,,,
+76,ETS,Recovered demand,Recovered by rolling median,3,0.07,,,
+83,ETS,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1703,0.167,0.4,0.167
+83,ETS,Recovered demand,Recovered demand (proposed method),1,0.1709,0.1709,0.5,0.1709
+83,ETS,Recovered demand,Recovered demand (proposed method),2,0.1237,0.0891,0.7,0.0945
+83,ETS,Recovered demand,Recovered demand (proposed method),3,0.1206,0.0745,0.8,0.0768
+83,ETS,Recovered demand,Recorded sales (lower bound),1,0.1811,0.1781,0.4,0.1781
+83,ETS,Recovered demand,Recorded sales (lower bound),2,0.0991,0.0854,0.6,0.0878
+83,ETS,Recovered demand,Recorded sales (lower bound),3,0.091,0.0697,0.7,0.0697
+83,ETS,Recovered demand,Recovered by uniform-hour projection,1,0.1833,,,
+83,ETS,Recovered demand,Recovered by uniform-hour projection,2,0.1403,,,
+83,ETS,Recovered demand,Recovered by uniform-hour projection,3,0.1373,,,
+83,ETS,Recovered demand,Recovered by rolling median,1,0.145,,,
+83,ETS,Recovered demand,Recovered by rolling median,2,0.0877,,,
+83,ETS,Recovered demand,Recovered by rolling median,3,0.0841,,,
+90,ETS,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1668,0.1566,0.4,0.1566
+90,ETS,Recovered demand,Recovered demand (proposed method),1,0.1644,0.1644,0.5,0.1644
+90,ETS,Recovered demand,Recovered demand (proposed method),2,0.1024,0.0824,0.8,0.0832
+90,ETS,Recovered demand,Recovered demand (proposed method),3,0.0987,0.0692,0.9,0.0715
+90,ETS,Recovered demand,Recorded sales (lower bound),1,0.193,0.1812,0.4,0.1812
+90,ETS,Recovered demand,Recorded sales (lower bound),2,0.0899,0.0837,0.7,0.0862
+90,ETS,Recovered demand,Recorded sales (lower bound),3,0.0798,0.0677,0.7,0.0677
+90,ETS,Recovered demand,Recovered by uniform-hour projection,1,0.1734,,,
+90,ETS,Recovered demand,Recovered by uniform-hour projection,2,0.1168,,,
+90,ETS,Recovered demand,Recovered by uniform-hour projection,3,0.1134,,,
+90,ETS,Recovered demand,Recovered by rolling median,1,0.1427,,,
+90,ETS,Recovered demand,Recovered by rolling median,2,0.0719,,,
+90,ETS,Recovered demand,Recovered by rolling median,3,0.0679,,,
+69,ETS,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.186,0.186,,
+69,ETS,Recorded sales,Recovered demand (proposed method),1,0.1963,0.1937,,
+69,ETS,Recorded sales,Recovered demand (proposed method),2,0.1502,0.1028,,
+69,ETS,Recorded sales,Recovered demand (proposed method),3,0.1472,0.0859,,
+69,ETS,Recorded sales,Recorded sales (lower bound),1,0.1922,0.1922,,
+69,ETS,Recorded sales,Recorded sales (lower bound),2,0.1175,0.0941,,
+69,ETS,Recorded sales,Recorded sales (lower bound),3,0.11,0.0725,,
+69,ETS,Recorded sales,Recovered by uniform-hour projection,1,0.2072,,,
+69,ETS,Recorded sales,Recovered by uniform-hour projection,2,0.1647,,,
+69,ETS,Recorded sales,Recovered by uniform-hour projection,3,0.1619,,,
+69,ETS,Recorded sales,Recovered by rolling median,1,0.1663,,,
+69,ETS,Recorded sales,Recovered by rolling median,2,0.1167,,,
+69,ETS,Recorded sales,Recovered by rolling median,3,0.1135,,,
+76,ETS,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1734,0.1734,0.5,0.1734
+76,ETS,Recorded sales,Recovered demand (proposed method),1,0.1801,0.1769,0.6,0.1769
+76,ETS,Recorded sales,Recovered demand (proposed method),2,0.1391,0.0912,0.9,0.0912
+76,ETS,Recorded sales,Recovered demand (proposed method),3,0.1365,0.0764,0.9,0.0764
+76,ETS,Recorded sales,Recorded sales (lower bound),1,0.1754,0.1754,0.5,0.1754
+76,ETS,Recorded sales,Recorded sales (lower bound),2,0.1036,0.0824,0.8,0.0844
+76,ETS,Recorded sales,Recorded sales (lower bound),3,0.0969,0.0646,0.8,0.0646
+76,ETS,Recorded sales,Recovered by uniform-hour projection,1,0.1926,,,
+76,ETS,Recorded sales,Recovered by uniform-hour projection,2,0.1555,,,
+76,ETS,Recorded sales,Recovered by uniform-hour projection,3,0.1531,,,
+76,ETS,Recorded sales,Recovered by rolling median,1,0.1502,,,
+76,ETS,Recorded sales,Recovered by rolling median,2,0.105,,,
+76,ETS,Recorded sales,Recovered by rolling median,3,0.1021,,,
+83,ETS,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1717,0.1717,0.5,0.1717
+83,ETS,Recorded sales,Recovered demand (proposed method),1,0.1942,0.1811,0.6,0.1835
+83,ETS,Recorded sales,Recovered demand (proposed method),2,0.1666,0.0992,0.9,0.0992
+83,ETS,Recorded sales,Recovered demand (proposed method),3,0.1648,0.0889,0.9,0.0889
+83,ETS,Recorded sales,Recorded sales (lower bound),1,0.1804,0.1787,0.5,0.1804
+83,ETS,Recorded sales,Recorded sales (lower bound),2,0.1317,0.0895,0.7,0.0983
+83,ETS,Recorded sales,Recorded sales (lower bound),3,0.1267,0.0716,0.8,0.0756
+83,ETS,Recorded sales,Recovered by uniform-hour projection,1,0.2077,,,
+83,ETS,Recorded sales,Recovered by uniform-hour projection,2,0.1824,,,
+83,ETS,Recorded sales,Recovered by uniform-hour projection,3,0.1807,,,
+83,ETS,Recorded sales,Recovered by rolling median,1,0.1594,,,
+83,ETS,Recorded sales,Recovered by rolling median,2,0.1289,,,
+83,ETS,Recorded sales,Recovered by rolling median,3,0.1268,,,
+90,ETS,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1623,0.1623,0.5,0.1623
+90,ETS,Recorded sales,Recovered demand (proposed method),1,0.1788,0.1728,0.7,0.1758
+90,ETS,Recorded sales,Recovered demand (proposed method),2,0.1429,0.0907,0.9,0.0907
+90,ETS,Recorded sales,Recovered demand (proposed method),3,0.1406,0.0791,0.9,0.0791
+90,ETS,Recorded sales,Recorded sales (lower bound),1,0.1781,0.1781,0.6,0.1834
+90,ETS,Recorded sales,Recorded sales (lower bound),2,0.1159,0.0884,0.8,0.0884
+90,ETS,Recorded sales,Recorded sales (lower bound),3,0.1099,0.0725,0.9,0.0729
+90,ETS,Recorded sales,Recovered by uniform-hour projection,1,0.1905,,,
+90,ETS,Recorded sales,Recovered by uniform-hour projection,2,0.1574,,,
+90,ETS,Recorded sales,Recovered by uniform-hour projection,3,0.1554,,,
+90,ETS,Recorded sales,Recovered by rolling median,1,0.1491,,,
+90,ETS,Recorded sales,Recovered by rolling median,2,0.1107,,,
+90,ETS,Recorded sales,Recovered by rolling median,3,0.1082,,,
+69,Empirical-28,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1798,0.1715,,
+69,Empirical-28,Recovered demand,Recovered demand (proposed method),1,0.1807,0.1807,,
+69,Empirical-28,Recovered demand,Recovered demand (proposed method),2,0.1276,0.0979,,
+69,Empirical-28,Recovered demand,Recovered demand (proposed method),3,0.1252,0.0835,,
+69,Empirical-28,Recovered demand,Recorded sales (lower bound),1,0.1934,0.1868,,
+69,Empirical-28,Recovered demand,Recorded sales (lower bound),2,0.1042,0.0911,,
+69,Empirical-28,Recovered demand,Recorded sales (lower bound),3,0.0962,0.0755,,
+69,Empirical-28,Recovered demand,Recovered by uniform-hour projection,1,0.1904,,,
+69,Empirical-28,Recovered demand,Recovered by uniform-hour projection,2,0.142,,,
+69,Empirical-28,Recovered demand,Recovered by uniform-hour projection,3,0.1398,,,
+69,Empirical-28,Recovered demand,Recovered by rolling median,1,0.1477,,,
+69,Empirical-28,Recovered demand,Recovered by rolling median,2,0.0911,,,
+69,Empirical-28,Recovered demand,Recovered by rolling median,3,0.0886,,,
+76,Empirical-28,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1815,0.1751,0.4,0.1751
+76,Empirical-28,Recovered demand,Recovered demand (proposed method),1,0.18,0.18,0.5,0.18
+76,Empirical-28,Recovered demand,Recovered demand (proposed method),2,0.1299,0.0946,0.8,0.0946
+76,Empirical-28,Recovered demand,Recovered demand (proposed method),3,0.1274,0.081,0.8,0.0813
+76,Empirical-28,Recovered demand,Recorded sales (lower bound),1,0.192,0.1866,0.4,0.1866
+76,Empirical-28,Recovered demand,Recorded sales (lower bound),2,0.104,0.0881,0.7,0.0881
+76,Empirical-28,Recovered demand,Recorded sales (lower bound),3,0.0966,0.0735,0.8,0.0735
+76,Empirical-28,Recovered demand,Recovered by uniform-hour projection,1,0.1909,,,
+76,Empirical-28,Recovered demand,Recovered by uniform-hour projection,2,0.1459,,,
+76,Empirical-28,Recovered demand,Recovered by uniform-hour projection,3,0.1436,,,
+76,Empirical-28,Recovered demand,Recovered by rolling median,1,0.1462,,,
+76,Empirical-28,Recovered demand,Recovered by rolling median,2,0.0929,,,
+76,Empirical-28,Recovered demand,Recovered by rolling median,3,0.0904,,,
+83,Empirical-28,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1701,0.1701,0.4,0.1728
+83,Empirical-28,Recovered demand,Recovered demand (proposed method),1,0.1851,0.1797,0.5,0.1851
+83,Empirical-28,Recovered demand,Recovered demand (proposed method),2,0.1518,0.1003,0.8,0.1003
+83,Empirical-28,Recovered demand,Recovered demand (proposed method),3,0.1502,0.0838,0.9,0.0838
+83,Empirical-28,Recovered demand,Recorded sales (lower bound),1,0.1836,0.1836,0.4,0.1872
+83,Empirical-28,Recovered demand,Recorded sales (lower bound),2,0.123,0.0939,0.7,0.0957
+83,Empirical-28,Recovered demand,Recorded sales (lower bound),3,0.1179,0.076,0.8,0.076
+83,Empirical-28,Recovered demand,Recovered by uniform-hour projection,1,0.1984,,,
+83,Empirical-28,Recovered demand,Recovered by uniform-hour projection,2,0.1679,,,
+83,Empirical-28,Recovered demand,Recovered by uniform-hour projection,3,0.1664,,,
+83,Empirical-28,Recovered demand,Recovered by rolling median,1,0.15,,,
+83,Empirical-28,Recovered demand,Recovered by rolling median,2,0.1129,,,
+83,Empirical-28,Recovered demand,Recovered by rolling median,3,0.1112,,,
+90,Empirical-28,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1698,0.1698,0.5,0.1698
+90,Empirical-28,Recovered demand,Recovered demand (proposed method),1,0.1809,0.177,0.6,0.177
+90,Empirical-28,Recovered demand,Recovered demand (proposed method),2,0.1423,0.0929,0.8,0.0929
+90,Empirical-28,Recovered demand,Recovered demand (proposed method),3,0.1403,0.0778,0.9,0.0778
+90,Empirical-28,Recovered demand,Recorded sales (lower bound),1,0.191,0.191,0.5,0.191
+90,Empirical-28,Recovered demand,Recorded sales (lower bound),2,0.1221,0.0963,0.8,0.0965
+90,Empirical-28,Recovered demand,Recorded sales (lower bound),3,0.1158,0.0761,0.8,0.0761
+90,Empirical-28,Recovered demand,Recovered by uniform-hour projection,1,0.192,,,
+90,Empirical-28,Recovered demand,Recovered by uniform-hour projection,2,0.1566,,,
+90,Empirical-28,Recovered demand,Recovered by uniform-hour projection,3,0.1547,,,
+90,Empirical-28,Recovered demand,Recovered by rolling median,1,0.1494,,,
+90,Empirical-28,Recovered demand,Recovered by rolling median,2,0.1089,,,
+90,Empirical-28,Recovered demand,Recovered by rolling median,3,0.1069,,,
+69,Empirical-28,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1772,0.1772,,
+69,Empirical-28,Recorded sales,Recovered demand (proposed method),1,0.1922,0.1879,,
+69,Empirical-28,Recorded sales,Recovered demand (proposed method),2,0.1556,0.1089,,
+69,Empirical-28,Recorded sales,Recovered demand (proposed method),3,0.154,0.0931,,
+69,Empirical-28,Recorded sales,Recorded sales (lower bound),1,0.1875,0.1875,,
+69,Empirical-28,Recorded sales,Recorded sales (lower bound),2,0.1244,0.0972,,
+69,Empirical-28,Recorded sales,Recorded sales (lower bound),3,0.1188,0.0785,,
+69,Empirical-28,Recorded sales,Recovered by uniform-hour projection,1,0.2033,,,
+69,Empirical-28,Recorded sales,Recovered by uniform-hour projection,2,0.1699,,,
+69,Empirical-28,Recorded sales,Recovered by uniform-hour projection,3,0.1684,,,
+69,Empirical-28,Recorded sales,Recovered by rolling median,1,0.1582,,,
+69,Empirical-28,Recorded sales,Recovered by rolling median,2,0.1206,,,
+69,Empirical-28,Recorded sales,Recovered by rolling median,3,0.119,,,
+76,Empirical-28,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1815,0.1815,0.5,0.1815
+76,Empirical-28,Recorded sales,Recovered demand (proposed method),1,0.1938,0.1873,0.6,0.1873
+76,Empirical-28,Recorded sales,Recovered demand (proposed method),2,0.158,0.1048,0.9,0.1048
+76,Empirical-28,Recorded sales,Recovered demand (proposed method),3,0.1562,0.0905,0.9,0.0905
+76,Empirical-28,Recorded sales,Recorded sales (lower bound),1,0.1876,0.1876,0.5,0.1876
+76,Empirical-28,Recorded sales,Recorded sales (lower bound),2,0.1239,0.0934,0.8,0.0934
+76,Empirical-28,Recorded sales,Recorded sales (lower bound),3,0.1187,0.0762,0.8,0.0762
+76,Empirical-28,Recorded sales,Recovered by uniform-hour projection,1,0.2062,,,
+76,Empirical-28,Recorded sales,Recovered by uniform-hour projection,2,0.1738,,,
+76,Empirical-28,Recorded sales,Recovered by uniform-hour projection,3,0.1721,,,
+76,Empirical-28,Recorded sales,Recovered by rolling median,1,0.1591,,,
+76,Empirical-28,Recorded sales,Recovered by rolling median,2,0.1224,,,
+76,Empirical-28,Recorded sales,Recovered by rolling median,3,0.1206,,,
+83,Empirical-28,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1791,0.1753,0.5,0.1791
+83,Empirical-28,Recorded sales,Recovered demand (proposed method),1,0.2046,0.187,0.6,0.1927
+83,Empirical-28,Recorded sales,Recovered demand (proposed method),2,0.1816,0.1117,0.9,0.1117
+83,Empirical-28,Recorded sales,Recovered demand (proposed method),3,0.1805,0.1018,0.9,0.1018
+83,Empirical-28,Recorded sales,Recorded sales (lower bound),1,0.1907,0.1862,0.5,0.1907
+83,Empirical-28,Recorded sales,Recorded sales (lower bound),2,0.1479,0.0998,0.8,0.1006
+83,Empirical-28,Recorded sales,Recorded sales (lower bound),3,0.1443,0.0818,0.8,0.0887
+83,Empirical-28,Recorded sales,Recovered by uniform-hour projection,1,0.2179,,,
+83,Empirical-28,Recorded sales,Recovered by uniform-hour projection,2,0.1968,,,
+83,Empirical-28,Recorded sales,Recovered by uniform-hour projection,3,0.1958,,,
+83,Empirical-28,Recorded sales,Recovered by rolling median,1,0.169,,,
+83,Empirical-28,Recorded sales,Recovered by rolling median,2,0.1445,,,
+83,Empirical-28,Recorded sales,Recovered by rolling median,3,0.1434,,,
+90,Empirical-28,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1778,0.1735,0.6,0.1735
+90,Empirical-28,Recorded sales,Recovered demand (proposed method),1,0.1993,0.1829,0.7,0.1829
+90,Empirical-28,Recorded sales,Recovered demand (proposed method),2,0.1731,0.101,0.9,0.101
+90,Empirical-28,Recorded sales,Recovered demand (proposed method),3,0.1717,0.0911,0.9,0.0911
+90,Empirical-28,Recorded sales,Recorded sales (lower bound),1,0.1951,0.1918,0.6,0.1918
+90,Empirical-28,Recorded sales,Recorded sales (lower bound),2,0.1466,0.0985,0.9,0.0985
+90,Empirical-28,Recorded sales,Recorded sales (lower bound),3,0.1422,0.0793,0.9,0.0793
+90,Empirical-28,Recorded sales,Recovered by uniform-hour projection,1,0.2109,,,
+90,Empirical-28,Recorded sales,Recovered by uniform-hour projection,2,0.1868,,,
+90,Empirical-28,Recorded sales,Recovered by uniform-hour projection,3,0.1856,,,
+90,Empirical-28,Recorded sales,Recovered by rolling median,1,0.1686,,,
+90,Empirical-28,Recorded sales,Recovered by rolling median,2,0.142,,,
+90,Empirical-28,Recorded sales,Recovered by rolling median,3,0.1406,,,
+69,LightGBM,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1684,0.1584,,
+69,LightGBM,Recovered demand,Recovered demand (proposed method),1,0.1671,0.1671,,
+69,LightGBM,Recovered demand,Recovered demand (proposed method),2,0.1109,0.079,,
+69,LightGBM,Recovered demand,Recovered demand (proposed method),3,0.1085,0.0648,,
+69,LightGBM,Recovered demand,Recorded sales (lower bound),1,0.183,0.1737,,
+69,LightGBM,Recovered demand,Recorded sales (lower bound),2,0.087,0.0757,,
+69,LightGBM,Recovered demand,Recorded sales (lower bound),3,0.0794,0.06,,
+69,LightGBM,Recovered demand,Recovered by uniform-hour projection,1,0.1775,,,
+69,LightGBM,Recovered demand,Recovered by uniform-hour projection,2,0.1261,,,
+69,LightGBM,Recovered demand,Recovered by uniform-hour projection,3,0.124,,,
+69,LightGBM,Recovered demand,Recovered by rolling median,1,0.1426,,,
+69,LightGBM,Recovered demand,Recovered by rolling median,2,0.0786,,,
+69,LightGBM,Recovered demand,Recovered by rolling median,3,0.076,,,
+76,LightGBM,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.156,0.15,0.4,0.15
+76,LightGBM,Recovered demand,Recovered demand (proposed method),1,0.155,0.155,0.5,0.155
+76,LightGBM,Recovered demand,Recovered demand (proposed method),2,0.1089,0.0729,0.8,0.0729
+76,LightGBM,Recovered demand,Recovered demand (proposed method),3,0.1071,0.0595,0.9,0.0595
+76,LightGBM,Recovered demand,Recorded sales (lower bound),1,0.1704,0.1631,0.4,0.1631
+76,LightGBM,Recovered demand,Recorded sales (lower bound),2,0.0837,0.0718,0.7,0.0718
+76,LightGBM,Recovered demand,Recorded sales (lower bound),3,0.0769,0.057,0.8,0.057
+76,LightGBM,Recovered demand,Recovered by uniform-hour projection,1,0.1668,,,
+76,LightGBM,Recovered demand,Recovered by uniform-hour projection,2,0.1257,,,
+76,LightGBM,Recovered demand,Recovered by uniform-hour projection,3,0.1241,,,
+76,LightGBM,Recovered demand,Recovered by rolling median,1,0.1276,,,
+76,LightGBM,Recovered demand,Recovered by rolling median,2,0.0748,,,
+76,LightGBM,Recovered demand,Recovered by rolling median,3,0.0729,,,
+83,LightGBM,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1469,0.1469,0.4,0.1487
+83,LightGBM,Recovered demand,Recovered demand (proposed method),1,0.1578,0.1532,0.5,0.1578
+83,LightGBM,Recovered demand,Recovered demand (proposed method),2,0.1233,0.0709,0.8,0.0745
+83,LightGBM,Recovered demand,Recovered demand (proposed method),3,0.122,0.0584,0.9,0.0584
+83,LightGBM,Recovered demand,Recorded sales (lower bound),1,0.16,0.16,0.4,0.1609
+83,LightGBM,Recovered demand,Recorded sales (lower bound),2,0.094,0.0709,0.7,0.0723
+83,LightGBM,Recovered demand,Recorded sales (lower bound),3,0.0887,0.0548,0.8,0.0548
+83,LightGBM,Recovered demand,Recovered by uniform-hour projection,1,0.172,,,
+83,LightGBM,Recovered demand,Recovered by uniform-hour projection,2,0.1406,,,
+83,LightGBM,Recovered demand,Recovered by uniform-hour projection,3,0.1394,,,
+83,LightGBM,Recovered demand,Recovered by rolling median,1,0.1287,,,
+83,LightGBM,Recovered demand,Recovered by rolling median,2,0.0861,,,
+83,LightGBM,Recovered demand,Recovered by rolling median,3,0.0846,,,
+90,LightGBM,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.1409,0.1374,0.5,0.1409
+90,LightGBM,Recovered demand,Recovered demand (proposed method),1,0.148,0.148,0.6,0.1492
+90,LightGBM,Recovered demand,Recovered demand (proposed method),2,0.1037,0.0661,0.9,0.0675
+90,LightGBM,Recovered demand,Recovered demand (proposed method),3,0.1023,0.054,0.9,0.054
+90,LightGBM,Recovered demand,Recorded sales (lower bound),1,0.1647,0.1596,0.5,0.1647
+90,LightGBM,Recovered demand,Recorded sales (lower bound),2,0.0839,0.0695,0.8,0.074
+90,LightGBM,Recovered demand,Recorded sales (lower bound),3,0.0775,0.0552,0.8,0.0552
+90,LightGBM,Recovered demand,Recovered by uniform-hour projection,1,0.1595,,,
+90,LightGBM,Recovered demand,Recovered by uniform-hour projection,2,0.1192,,,
+90,LightGBM,Recovered demand,Recovered by uniform-hour projection,3,0.1179,,,
+90,LightGBM,Recovered demand,Recovered by rolling median,1,0.1235,,,
+90,LightGBM,Recovered demand,Recovered by rolling median,2,0.0724,,,
+90,LightGBM,Recovered demand,Recovered by rolling median,3,0.0709,,,
+69,LightGBM,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1632,0.1632,,
+69,LightGBM,Recorded sales,Recovered demand (proposed method),1,0.1776,0.1719,,
+69,LightGBM,Recorded sales,Recovered demand (proposed method),2,0.1375,0.084,,
+69,LightGBM,Recorded sales,Recovered demand (proposed method),3,0.1358,0.074,,
+69,LightGBM,Recorded sales,Recorded sales (lower bound),1,0.1716,0.1716,,
+69,LightGBM,Recorded sales,Recorded sales (lower bound),2,0.103,0.074,,
+69,LightGBM,Recorded sales,Recorded sales (lower bound),3,0.0975,0.0587,,
+69,LightGBM,Recorded sales,Recovered by uniform-hour projection,1,0.1899,,,
+69,LightGBM,Recorded sales,Recovered by uniform-hour projection,2,0.1529,,,
+69,LightGBM,Recorded sales,Recovered by uniform-hour projection,3,0.1514,,,
+69,LightGBM,Recorded sales,Recovered by rolling median,1,0.1476,,,
+69,LightGBM,Recorded sales,Recovered by rolling median,2,0.104,,,
+69,LightGBM,Recorded sales,Recovered by rolling median,3,0.1022,,,
+76,LightGBM,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1505,0.1505,0.5,0.1505
+76,LightGBM,Recorded sales,Recovered demand (proposed method),1,0.1658,0.1587,0.6,0.1587
+76,LightGBM,Recorded sales,Recovered demand (proposed method),2,0.1351,0.0774,0.9,0.0774
+76,LightGBM,Recorded sales,Recovered demand (proposed method),3,0.134,0.0688,0.9,0.0688
+76,LightGBM,Recorded sales,Recorded sales (lower bound),1,0.1573,0.1573,0.5,0.1573
+76,LightGBM,Recorded sales,Recorded sales (lower bound),2,0.098,0.0691,0.8,0.0691
+76,LightGBM,Recorded sales,Recorded sales (lower bound),3,0.0938,0.0561,0.9,0.0563
+76,LightGBM,Recorded sales,Recovered by uniform-hour projection,1,0.1799,,,
+76,LightGBM,Recorded sales,Recovered by uniform-hour projection,2,0.1521,,,
+76,LightGBM,Recorded sales,Recovered by uniform-hour projection,3,0.1511,,,
+76,LightGBM,Recorded sales,Recovered by rolling median,1,0.1324,,,
+76,LightGBM,Recorded sales,Recovered by rolling median,2,0.0995,,,
+76,LightGBM,Recorded sales,Recovered by rolling median,3,0.0983,,,
+83,LightGBM,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1541,0.1495,0.5,0.1541
+83,LightGBM,Recorded sales,Recovered demand (proposed method),1,0.1824,0.1632,0.6,0.1707
+83,LightGBM,Recorded sales,Recovered demand (proposed method),2,0.1614,0.0894,0.9,0.0894
+83,LightGBM,Recorded sales,Recovered demand (proposed method),3,0.1606,0.0841,0.9,0.0841
+83,LightGBM,Recorded sales,Recorded sales (lower bound),1,0.1643,0.1592,0.5,0.1643
+83,LightGBM,Recorded sales,Recorded sales (lower bound),2,0.1235,0.072,0.8,0.0769
+83,LightGBM,Recorded sales,Recorded sales (lower bound),3,0.1201,0.0597,0.8,0.0684
+83,LightGBM,Recorded sales,Recovered by uniform-hour projection,1,0.197,,,
+83,LightGBM,Recorded sales,Recovered by uniform-hour projection,2,0.1778,,,
+83,LightGBM,Recorded sales,Recovered by uniform-hour projection,3,0.1771,,,
+83,LightGBM,Recorded sales,Recovered by rolling median,1,0.1469,,,
+83,LightGBM,Recorded sales,Recovered by rolling median,2,0.1234,,,
+83,LightGBM,Recorded sales,Recovered by rolling median,3,0.1225,,,
+90,LightGBM,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1455,0.1446,0.6,0.1446
+90,LightGBM,Recorded sales,Recovered demand (proposed method),1,0.1673,0.1553,0.8,0.1612
+90,LightGBM,Recorded sales,Recovered demand (proposed method),2,0.1397,0.0768,0.9,0.0768
+90,LightGBM,Recorded sales,Recovered demand (proposed method),3,0.1387,0.0709,0.9,0.0709
+90,LightGBM,Recorded sales,Recorded sales (lower bound),1,0.1604,0.1604,0.6,0.1606
+90,LightGBM,Recorded sales,Recorded sales (lower bound),2,0.1085,0.0719,0.9,0.0719
+90,LightGBM,Recorded sales,Recorded sales (lower bound),3,0.1045,0.0574,0.9,0.0574
+90,LightGBM,Recorded sales,Recovered by uniform-hour projection,1,0.1805,,,
+90,LightGBM,Recorded sales,Recovered by uniform-hour projection,2,0.1551,,,
+90,LightGBM,Recorded sales,Recovered by uniform-hour projection,3,0.1542,,,
+90,LightGBM,Recorded sales,Recovered by rolling median,1,0.1383,,,
+90,LightGBM,Recorded sales,Recovered by rolling median,2,0.1083,,,
+90,LightGBM,Recorded sales,Recovered by rolling median,3,0.1074,,,
+69,Seasonal naive,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.2389,,,
+69,Seasonal naive,Recovered demand,Recovered demand (proposed method),1,0.2193,,,
+69,Seasonal naive,Recovered demand,Recovered demand (proposed method),2,0.1388,,,
+69,Seasonal naive,Recovered demand,Recovered demand (proposed method),3,0.129,,,
+69,Seasonal naive,Recovered demand,Recorded sales (lower bound),1,0.2447,,,
+69,Seasonal naive,Recovered demand,Recorded sales (lower bound),2,0.1231,,,
+69,Seasonal naive,Recovered demand,Recorded sales (lower bound),3,0.1047,,,
+69,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,1,0.2254,,,
+69,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,2,0.1514,,,
+69,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,3,0.1422,,,
+69,Seasonal naive,Recovered demand,Recovered by rolling median,1,0.2034,,,
+69,Seasonal naive,Recovered demand,Recovered by rolling median,2,0.1124,,,
+69,Seasonal naive,Recovered demand,Recovered by rolling median,3,0.1009,,,
+76,Seasonal naive,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.2392,,,
+76,Seasonal naive,Recovered demand,Recovered demand (proposed method),1,0.2159,,,
+76,Seasonal naive,Recovered demand,Recovered demand (proposed method),2,0.1357,,,
+76,Seasonal naive,Recovered demand,Recovered demand (proposed method),3,0.1285,,,
+76,Seasonal naive,Recovered demand,Recorded sales (lower bound),1,0.2474,,,
+76,Seasonal naive,Recovered demand,Recorded sales (lower bound),2,0.1223,,,
+76,Seasonal naive,Recovered demand,Recorded sales (lower bound),3,0.1075,,,
+76,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,1,0.2216,,,
+76,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,2,0.1486,,,
+76,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,3,0.1421,,,
+76,Seasonal naive,Recovered demand,Recovered by rolling median,1,0.2032,,,
+76,Seasonal naive,Recovered demand,Recovered by rolling median,2,0.1108,,,
+76,Seasonal naive,Recovered demand,Recovered by rolling median,3,0.1023,,,
+83,Seasonal naive,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.207,,,
+83,Seasonal naive,Recovered demand,Recovered demand (proposed method),1,0.2014,,,
+83,Seasonal naive,Recovered demand,Recovered demand (proposed method),2,0.1441,,,
+83,Seasonal naive,Recovered demand,Recovered demand (proposed method),3,0.1376,,,
+83,Seasonal naive,Recovered demand,Recorded sales (lower bound),1,0.2175,,,
+83,Seasonal naive,Recovered demand,Recorded sales (lower bound),2,0.1254,,,
+83,Seasonal naive,Recovered demand,Recorded sales (lower bound),3,0.112,,,
+83,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,1,0.2111,,,
+83,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,2,0.1587,,,
+83,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,3,0.1528,,,
+83,Seasonal naive,Recovered demand,Recovered by rolling median,1,0.1847,,,
+83,Seasonal naive,Recovered demand,Recovered by rolling median,2,0.1148,,,
+83,Seasonal naive,Recovered demand,Recovered by rolling median,3,0.1065,,,
+90,Seasonal naive,Recovered demand,"Stockout-free days only, truth = recorded sales",1,0.2116,,,
+90,Seasonal naive,Recovered demand,Recovered demand (proposed method),1,0.2,,,
+90,Seasonal naive,Recovered demand,Recovered demand (proposed method),2,0.1201,,,
+90,Seasonal naive,Recovered demand,Recovered demand (proposed method),3,0.1111,,,
+90,Seasonal naive,Recovered demand,Recorded sales (lower bound),1,0.2355,,,
+90,Seasonal naive,Recovered demand,Recorded sales (lower bound),2,0.1142,,,
+90,Seasonal naive,Recovered demand,Recorded sales (lower bound),3,0.0956,,,
+90,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,1,0.2058,,,
+90,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,2,0.1325,,,
+90,Seasonal naive,Recovered demand,Recovered by uniform-hour projection,3,0.1242,,,
+90,Seasonal naive,Recovered demand,Recovered by rolling median,1,0.1874,,,
+90,Seasonal naive,Recovered demand,Recovered by rolling median,2,0.0959,,,
+90,Seasonal naive,Recovered demand,Recovered by rolling median,3,0.0851,,,
+69,Seasonal naive,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.2173,,,
+69,Seasonal naive,Recorded sales,Recovered demand (proposed method),1,0.2192,,,
+69,Seasonal naive,Recorded sales,Recovered demand (proposed method),2,0.1614,,,
+69,Seasonal naive,Recorded sales,Recovered demand (proposed method),3,0.1562,,,
+69,Seasonal naive,Recorded sales,Recorded sales (lower bound),1,0.2194,,,
+69,Seasonal naive,Recorded sales,Recorded sales (lower bound),2,0.1312,,,
+69,Seasonal naive,Recorded sales,Recorded sales (lower bound),3,0.1204,,,
+69,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,1,0.2283,,,
+69,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,2,0.175,,,
+69,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,3,0.1702,,,
+69,Seasonal naive,Recorded sales,Recovered by rolling median,1,0.1945,,,
+69,Seasonal naive,Recorded sales,Recovered by rolling median,2,0.1309,,,
+69,Seasonal naive,Recorded sales,Recovered by rolling median,3,0.1252,,,
+76,Seasonal naive,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.2141,,,
+76,Seasonal naive,Recorded sales,Recovered demand (proposed method),1,0.2147,,,
+76,Seasonal naive,Recorded sales,Recovered demand (proposed method),2,0.163,,,
+76,Seasonal naive,Recorded sales,Recovered demand (proposed method),3,0.1601,,,
+76,Seasonal naive,Recorded sales,Recorded sales (lower bound),1,0.2155,,,
+76,Seasonal naive,Recorded sales,Recorded sales (lower bound),2,0.132,,,
+76,Seasonal naive,Recorded sales,Recorded sales (lower bound),3,0.1249,,,
+76,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,1,0.2243,,,
+76,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,2,0.1773,,,
+76,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,3,0.1746,,,
+76,Seasonal naive,Recorded sales,Recovered by rolling median,1,0.1909,,,
+76,Seasonal naive,Recorded sales,Recovered by rolling median,2,0.1328,,,
+76,Seasonal naive,Recorded sales,Recovered by rolling median,3,0.1297,,,
+83,Seasonal naive,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1988,,,
+83,Seasonal naive,Recorded sales,Recovered demand (proposed method),1,0.2156,,,
+83,Seasonal naive,Recorded sales,Recovered demand (proposed method),2,0.1808,,,
+83,Seasonal naive,Recorded sales,Recovered demand (proposed method),3,0.178,,,
+83,Seasonal naive,Recorded sales,Recorded sales (lower bound),1,0.2062,,,
+83,Seasonal naive,Recorded sales,Recorded sales (lower bound),2,0.1488,,,
+83,Seasonal naive,Recorded sales,Recorded sales (lower bound),3,0.1421,,,
+83,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,1,0.2277,,,
+83,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,2,0.1957,,,
+83,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,3,0.1931,,,
+83,Seasonal naive,Recorded sales,Recovered by rolling median,1,0.1866,,,
+83,Seasonal naive,Recorded sales,Recovered by rolling median,2,0.1465,,,
+83,Seasonal naive,Recorded sales,Recovered by rolling median,3,0.1434,,,
+90,Seasonal naive,Recorded sales,"Stockout-free days only, truth = recorded sales",1,0.1945,,,
+90,Seasonal naive,Recorded sales,Recovered demand (proposed method),1,0.2036,,,
+90,Seasonal naive,Recorded sales,Recovered demand (proposed method),2,0.1518,,,
+90,Seasonal naive,Recorded sales,Recovered demand (proposed method),3,0.1477,,,
+90,Seasonal naive,Recorded sales,Recorded sales (lower bound),1,0.2092,,,
+90,Seasonal naive,Recorded sales,Recorded sales (lower bound),2,0.1285,,,
+90,Seasonal naive,Recorded sales,Recorded sales (lower bound),3,0.119,,,
+90,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,1,0.2129,,,
+90,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,2,0.1652,,,
+90,Seasonal naive,Recorded sales,Recovered by uniform-hour projection,3,0.1614,,,
+90,Seasonal naive,Recorded sales,Recovered by rolling median,1,0.1794,,,
+90,Seasonal naive,Recorded sales,Recovered by rolling median,2,0.1223,,,
+90,Seasonal naive,Recorded sales,Recovered by rolling median,3,0.118,,,

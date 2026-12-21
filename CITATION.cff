@@ -4,8 +4,8 @@ title: "Stockout-Aware Probabilistic Forecasting and Replenishment for Perishabl
 authors:
   - family-names: "Sasi"
     given-names: "Archana"
-version: 1.1.0
-date-released: 2026-10-14
+version: 1.2.0
+date-released: 2026-12-21
 license: MIT
 repository-code: "https://github.com/Dr-Archana-Sasi/perishable-forecast"
 keywords:

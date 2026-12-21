@@ -1,0 +1,13 @@
+eval_set,model,trained_on,share_below_q10,share_below_q30,share_below_q50,share_below_q70,share_below_q90,coverage_40,coverage_80,avg_calibration_error
+A,ETS,Recorded sales,0.0628,0.2078,0.3792,0.5578,0.747,0.3513,0.6877,0.1091
+A,ETS,Recovered demand,0.0765,0.285,0.5122,0.7062,0.864,0.4225,0.7911,0.0283
+A,Empirical-28,Recorded sales,0.0788,0.2165,0.3501,0.5024,0.7066,0.3296,0.6488,0.1291
+A,Empirical-28,Recovered demand,0.1166,0.2909,0.442,0.6133,0.8246,0.3482,0.7223,0.0545
+A,LightGBM,Recorded sales,0.0683,0.2047,0.3505,0.5121,0.7072,0.3078,0.6403,0.1314
+A,LightGBM,Recovered demand,0.1081,0.2789,0.451,0.6299,0.833,0.3513,0.7259,0.0458
+B,ETS,Recorded sales,0.0961,0.3033,0.5192,0.7121,0.8809,0.4106,0.7901,0.0283
+B,ETS,Recovered demand,0.11,0.3882,0.6475,0.8304,0.9458,0.444,0.8413,0.0857
+B,Empirical-28,Recorded sales,0.1215,0.3196,0.4818,0.6436,0.8422,0.3952,0.7554,0.0441
+B,Empirical-28,Recovered demand,0.1729,0.4068,0.575,0.7439,0.9199,0.3778,0.7709,0.0645
+B,LightGBM,Recorded sales,0.106,0.3032,0.4896,0.6715,0.8578,0.3691,0.754,0.0365
+B,LightGBM,Recovered demand,0.1594,0.3878,0.5889,0.7701,0.9282,0.3828,0.7704,0.0669

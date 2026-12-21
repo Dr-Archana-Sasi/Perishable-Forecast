@@ -1,0 +1,385 @@
+week_origin_day,scenario,truth,shelf_life_days,trained_on,cost_at_critical_ratio,fill_rate_at_critical_ratio,waste_at_critical_ratio,best_order_level,cost_at_best_level
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recorded sales,0.1776,0.74,0.114,0.6,0.1719
+69,Lead time 1 day,Recovered demand (proposed method),1,Recorded sales,0.1776,0.74,0.114,0.6,0.1719
+69,Lead time 2 days,Recovered demand (proposed method),1,Recorded sales,0.1776,0.74,0.114,0.6,0.1719
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1798,0.7374,0.1161,0.6,0.174
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1843,0.7356,0.1241,0.6,0.1787
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1773,0.7376,0.111,0.6,0.1707
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1767,0.7285,0.101,0.7,0.1686
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recorded sales,0.1794,0.735,0.1132,0.6,0.1728
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recorded sales,0.1375,0.7402,0.0202,0.9,0.084
+69,Lead time 1 day,Recovered demand (proposed method),2,Recorded sales,0.136,0.7495,0.028,0.9,0.1007
+69,Lead time 2 days,Recovered demand (proposed method),2,Recorded sales,0.1355,0.7614,0.0408,0.9,0.1104
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.139,0.7377,0.0207,0.9,0.0849
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1417,0.7336,0.0226,0.9,0.0881
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1383,0.7378,0.0192,0.9,0.0835
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1421,0.7286,0.0174,0.9,0.0958
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recorded sales,0.1409,0.7381,0.0263,0.9,0.1015
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recorded sales,0.1358,0.7403,0.0159,0.9,0.074
+69,Lead time 1 day,Recovered demand (proposed method),3,Recorded sales,0.1334,0.7497,0.0214,0.9,0.0909
+69,Lead time 2 days,Recovered demand (proposed method),3,Recorded sales,0.1331,0.7622,0.0358,0.9,0.1038
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1372,0.7378,0.0162,0.9,0.0747
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1398,0.7337,0.0177,0.9,0.0775
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1368,0.7378,0.0154,0.9,0.0763
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.141,0.7287,0.0144,0.9,0.0912
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recorded sales,0.1385,0.7385,0.0206,0.9,0.0944
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recorded sales,0.1716,0.8274,0.1709,0.5,0.1716
+69,Lead time 1 day,Recorded sales (lower bound),1,Recorded sales,0.1716,0.8274,0.1709,0.5,0.1716
+69,Lead time 2 days,Recorded sales (lower bound),1,Recorded sales,0.1716,0.8274,0.1709,0.5,0.1716
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1743,0.8241,0.1733,0.5,0.1743
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1815,0.8202,0.1826,0.5,0.1815
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1705,0.8251,0.1676,0.5,0.1705
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1673,0.8168,0.1563,0.5,0.1673
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recorded sales,0.1733,0.8219,0.1701,0.5,0.1733
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recorded sales,0.103,0.8277,0.0391,0.8,0.074
+69,Lead time 1 day,Recorded sales (lower bound),2,Recorded sales,0.1037,0.8407,0.0541,0.8,0.0879
+69,Lead time 2 days,Recorded sales (lower bound),2,Recorded sales,0.107,0.8557,0.0754,0.8,0.0991
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1049,0.8244,0.0399,0.8,0.0754
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1094,0.8179,0.0428,0.8,0.0791
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1034,0.8254,0.0377,0.8,0.0728
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1064,0.8171,0.0354,0.8,0.078
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recorded sales,0.1072,0.831,0.0518,0.8,0.0871
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recorded sales,0.0975,0.828,0.0269,0.9,0.0587
+69,Lead time 1 day,Recorded sales (lower bound),3,Recorded sales,0.0963,0.8413,0.0387,0.9,0.0704
+69,Lead time 2 days,Recorded sales (lower bound),3,Recorded sales,0.1,0.8571,0.0626,0.8,0.0872
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.0993,0.8247,0.0275,0.9,0.0594
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1033,0.8181,0.0294,0.9,0.0621
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.0982,0.8257,0.026,0.9,0.0583
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1017,0.8173,0.0248,0.9,0.0662
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recorded sales,0.1003,0.8318,0.0376,0.9,0.0704
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recovered demand,0.1671,0.8012,0.1445,0.5,0.1671
+69,Lead time 1 day,Recovered demand (proposed method),1,Recovered demand,0.1671,0.8012,0.1445,0.5,0.1671
+69,Lead time 2 days,Recovered demand (proposed method),1,Recovered demand,0.1671,0.8012,0.1445,0.5,0.1671
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1691,0.7989,0.1466,0.5,0.1691
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1751,0.7941,0.1537,0.5,0.1751
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1652,0.7967,0.1376,0.5,0.1652
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1654,0.7765,0.1213,0.6,0.1654
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recovered demand,0.1673,0.7945,0.1399,0.5,0.1673
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recovered demand,0.1109,0.8013,0.028,0.8,0.079
+69,Lead time 1 day,Recovered demand (proposed method),2,Recovered demand,0.1104,0.8126,0.0395,0.8,0.0918
+69,Lead time 2 days,Recovered demand (proposed method),2,Recovered demand,0.1126,0.8264,0.0588,0.8,0.1021
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1123,0.7989,0.0286,0.8,0.08
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1159,0.7932,0.0305,0.8,0.0832
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.112,0.7968,0.0254,0.9,0.0788
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1205,0.7766,0.0221,0.9,0.0927
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recovered demand,0.1144,0.8014,0.0362,0.9,0.09
+69,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recovered demand,0.1085,0.8014,0.0225,0.9,0.0648
+69,Lead time 1 day,Recovered demand (proposed method),3,Recovered demand,0.1068,0.813,0.0316,0.9,0.0768
+69,Lead time 2 days,Recovered demand (proposed method),3,Recovered demand,0.109,0.8274,0.0521,0.9,0.0917
+69,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1099,0.799,0.0229,0.9,0.0654
+69,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1133,0.7932,0.0243,0.9,0.0675
+69,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.11,0.7969,0.0207,0.9,0.0681
+69,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1189,0.7767,0.0184,0.9,0.087
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recovered demand,0.1112,0.8018,0.0292,0.9,0.0797
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recovered demand,0.183,0.8765,0.2167,0.4,0.1737
+69,Lead time 1 day,Recorded sales (lower bound),1,Recovered demand,0.183,0.8765,0.2167,0.4,0.1737
+69,Lead time 2 days,Recorded sales (lower bound),1,Recovered demand,0.183,0.8765,0.2167,0.4,0.1737
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1854,0.8739,0.2188,0.4,0.1764
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1932,0.8673,0.2264,0.4,0.1844
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1787,0.8732,0.2089,0.4,0.1715
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.17,0.8579,0.1875,0.4,0.1666
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recovered demand,0.1812,0.8706,0.2111,0.4,0.1743
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recovered demand,0.087,0.8767,0.0548,0.7,0.0757
+69,Lead time 1 day,Recorded sales (lower bound),2,Recovered demand,0.0922,0.8909,0.0778,0.6,0.0891
+69,Lead time 2 days,Recorded sales (lower bound),2,Recovered demand,0.104,0.9053,0.1112,0.6,0.1039
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0887,0.8739,0.0555,0.7,0.0771
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0935,0.8664,0.0581,0.7,0.0811
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0867,0.8734,0.051,0.7,0.0733
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0913,0.8581,0.0454,0.8,0.078
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recovered demand,0.0934,0.8826,0.0729,0.7,0.0871
+69,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recovered demand,0.0794,0.8769,0.039,0.8,0.06
+69,Lead time 1 day,Recorded sales (lower bound),3,Recovered demand,0.0818,0.8917,0.0583,0.8,0.0731
+69,Lead time 2 days,Recorded sales (lower bound),3,Recovered demand,0.0936,0.9067,0.0938,0.6,0.0919
+69,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.081,0.874,0.0395,0.8,0.0607
+69,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0852,0.8667,0.0411,0.8,0.0632
+69,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0796,0.8736,0.0363,0.8,0.0579
+69,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0852,0.8583,0.0323,0.8,0.0657
+69,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recovered demand,0.0839,0.8835,0.0548,0.8,0.0699
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recorded sales,0.1658,0.7435,0.0916,0.6,0.1587
+76,Lead time 1 day,Recovered demand (proposed method),1,Recorded sales,0.1658,0.7435,0.0916,0.6,0.1587
+76,Lead time 2 days,Recovered demand (proposed method),1,Recorded sales,0.1658,0.7435,0.0916,0.6,0.1587
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1676,0.742,0.0944,0.6,0.1607
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1749,0.7347,0.1031,0.6,0.1671
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1661,0.7419,0.0909,0.6,0.159
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1696,0.7297,0.0863,0.6,0.1632
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recorded sales,0.168,0.7406,0.0937,0.6,0.1609
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recorded sales,0.1351,0.7436,0.0181,0.9,0.0774
+76,Lead time 1 day,Recovered demand (proposed method),2,Recorded sales,0.1358,0.7514,0.0298,0.9,0.1004
+76,Lead time 2 days,Recovered demand (proposed method),2,Recorded sales,0.1345,0.7564,0.0326,0.9,0.1082
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1361,0.7418,0.0187,0.9,0.0783
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1412,0.7326,0.0201,0.9,0.0815
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1357,0.742,0.0178,0.9,0.0799
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1412,0.7298,0.0165,0.9,0.0974
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recorded sales,0.1404,0.7409,0.0286,0.9,0.1047
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recorded sales,0.134,0.7436,0.0153,0.9,0.0688
+76,Lead time 1 day,Recovered demand (proposed method),3,Recorded sales,0.134,0.7516,0.0256,0.9,0.0926
+76,Lead time 2 days,Recovered demand (proposed method),3,Recorded sales,0.1325,0.7568,0.028,0.9,0.1014
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.135,0.7419,0.0157,0.9,0.0696
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.14,0.7325,0.0168,0.9,0.0723
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1346,0.7421,0.015,0.9,0.073
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1402,0.7298,0.0139,0.9,0.0923
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recorded sales,0.1387,0.7411,0.0245,0.9,0.0983
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recorded sales,0.1573,0.8366,0.1531,0.5,0.1573
+76,Lead time 1 day,Recorded sales (lower bound),1,Recorded sales,0.1573,0.8366,0.1531,0.5,0.1573
+76,Lead time 2 days,Recorded sales (lower bound),1,Recorded sales,0.1573,0.8366,0.1531,0.5,0.1573
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.16,0.8345,0.1562,0.5,0.16
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1693,0.8251,0.1655,0.5,0.1693
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1574,0.8352,0.1522,0.5,0.1574
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1591,0.8229,0.1463,0.5,0.1591
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recorded sales,0.16,0.8331,0.1553,0.5,0.16
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recorded sales,0.098,0.8368,0.0378,0.8,0.0691
+76,Lead time 1 day,Recorded sales (lower bound),2,Recorded sales,0.103,0.8484,0.0604,0.8,0.0901
+76,Lead time 2 days,Recorded sales (lower bound),2,Recorded sales,0.1039,0.8567,0.07,0.8,0.0965
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.0996,0.8343,0.0386,0.8,0.0704
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1059,0.8229,0.0404,0.8,0.0742
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.0985,0.8354,0.0372,0.8,0.0694
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1036,0.8231,0.0356,0.8,0.0791
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recorded sales,0.1064,0.8396,0.0587,0.8,0.0917
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recorded sales,0.0938,0.8369,0.0284,0.8,0.0561
+76,Lead time 1 day,Recorded sales (lower bound),3,Recorded sales,0.0971,0.8492,0.0487,0.9,0.0769
+76,Lead time 2 days,Recorded sales (lower bound),3,Recorded sales,0.098,0.8575,0.0587,0.8,0.0848
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.0953,0.8344,0.029,0.9,0.057
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1014,0.8228,0.0301,0.9,0.0595
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.0943,0.8355,0.0279,0.9,0.0569
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.0996,0.8232,0.0264,0.9,0.0686
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recorded sales,0.1006,0.8404,0.0472,0.9,0.0787
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recovered demand,0.155,0.8013,0.1219,0.5,0.155
+76,Lead time 1 day,Recovered demand (proposed method),1,Recovered demand,0.155,0.8013,0.1219,0.5,0.155
+76,Lead time 2 days,Recovered demand (proposed method),1,Recovered demand,0.155,0.8013,0.1219,0.5,0.155
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1571,0.7993,0.1243,0.5,0.1571
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1635,0.7937,0.1321,0.5,0.1635
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.155,0.7966,0.118,0.5,0.155
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1603,0.7738,0.1087,0.6,0.1602
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recovered demand,0.1571,0.7947,0.1205,0.5,0.1571
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recovered demand,0.1089,0.8015,0.0235,0.8,0.0729
+76,Lead time 1 day,Recovered demand (proposed method),2,Recovered demand,0.1108,0.8112,0.0388,0.8,0.0916
+76,Lead time 2 days,Recovered demand (proposed method),2,Recovered demand,0.1104,0.8176,0.0449,0.8,0.0971
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1102,0.7993,0.0241,0.8,0.0739
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1143,0.7924,0.0258,0.8,0.0769
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1107,0.7968,0.0222,0.9,0.0775
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.121,0.7739,0.0202,0.9,0.096
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recovered demand,0.1149,0.8001,0.0362,0.9,0.0963
+76,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recovered demand,0.1071,0.8015,0.0193,0.9,0.0595
+76,Lead time 1 day,Recovered demand (proposed method),3,Recovered demand,0.1075,0.8116,0.0316,0.9,0.0786
+76,Lead time 2 days,Recovered demand (proposed method),3,Recovered demand,0.1068,0.8181,0.0374,0.9,0.0857
+76,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1084,0.7994,0.0197,0.9,0.0602
+76,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1123,0.7923,0.0208,0.9,0.0623
+76,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1091,0.7968,0.0185,0.9,0.0676
+76,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1196,0.7739,0.0168,0.9,0.0901
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recovered demand,0.112,0.8006,0.0298,0.9,0.0864
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recovered demand,0.1704,0.8803,0.2008,0.4,0.1631
+76,Lead time 1 day,Recorded sales (lower bound),1,Recovered demand,0.1704,0.8803,0.2008,0.4,0.1631
+76,Lead time 2 days,Recorded sales (lower bound),1,Recovered demand,0.1704,0.8803,0.2008,0.4,0.1631
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.173,0.8778,0.2031,0.4,0.1659
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1813,0.8705,0.2113,0.4,0.1749
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1682,0.8769,0.1957,0.4,0.1623
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1665,0.8574,0.1817,0.4,0.1627
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recovered demand,0.1708,0.8745,0.1982,0.4,0.1651
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recovered demand,0.0837,0.8806,0.0517,0.7,0.0718
+76,Lead time 1 day,Recorded sales (lower bound),2,Recovered demand,0.0943,0.8931,0.0839,0.6,0.0917
+76,Lead time 2 days,Recorded sales (lower bound),2,Recovered demand,0.1007,0.9016,0.1025,0.6,0.0998
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0854,0.878,0.0525,0.7,0.0733
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0906,0.8696,0.0552,0.7,0.0775
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0843,0.8771,0.0495,0.7,0.072
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0917,0.8576,0.0457,0.7,0.0811
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recovered demand,0.096,0.885,0.0801,0.7,0.0928
+76,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recovered demand,0.0769,0.8808,0.0377,0.8,0.057
+76,Lead time 1 day,Recorded sales (lower bound),3,Recovered demand,0.0837,0.894,0.0643,0.7,0.0767
+76,Lead time 2 days,Recorded sales (lower bound),3,Recovered demand,0.0894,0.9026,0.0828,0.7,0.0863
+76,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0783,0.8782,0.0382,0.8,0.0579
+76,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0831,0.8696,0.0396,0.8,0.0603
+76,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0778,0.8773,0.0362,0.8,0.0581
+76,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0858,0.8578,0.0332,0.8,0.0694
+76,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recovered demand,0.0861,0.8861,0.0618,0.8,0.0779
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recorded sales,0.1824,0.6859,0.0688,0.8,0.1632
+83,Lead time 1 day,Recovered demand (proposed method),1,Recorded sales,0.1824,0.6859,0.0688,0.8,0.1632
+83,Lead time 2 days,Recovered demand (proposed method),1,Recorded sales,0.1824,0.6859,0.0688,0.8,0.1632
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1837,0.6847,0.0707,0.8,0.1648
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1884,0.6798,0.077,0.8,0.1698
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1835,0.682,0.067,0.8,0.1627
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1901,0.6635,0.0617,0.8,0.1703
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recorded sales,0.1848,0.681,0.0691,0.8,0.1643
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recorded sales,0.1614,0.6861,0.0127,0.9,0.0894
+83,Lead time 1 day,Recovered demand (proposed method),2,Recorded sales,0.1608,0.693,0.0205,0.9,0.1166
+83,Lead time 2 days,Recovered demand (proposed method),2,Recorded sales,0.1601,0.6974,0.0245,0.9,0.1274
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1622,0.6847,0.013,0.9,0.0904
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1656,0.6785,0.014,0.9,0.0934
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1632,0.6822,0.0124,0.9,0.0964
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.172,0.6637,0.0114,0.9,0.1196
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recorded sales,0.1675,0.6786,0.0197,0.9,0.1248
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recorded sales,0.1606,0.6862,0.0106,0.9,0.0841
+83,Lead time 1 day,Recovered demand (proposed method),3,Recorded sales,0.1595,0.6932,0.0174,0.9,0.1119
+83,Lead time 2 days,Recovered demand (proposed method),3,Recorded sales,0.159,0.6977,0.0218,0.9,0.124
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1614,0.6847,0.0109,0.9,0.085
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1646,0.6786,0.0115,0.9,0.0877
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1625,0.6823,0.0104,0.9,0.0926
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1713,0.6637,0.0096,0.9,0.1169
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recorded sales,0.1664,0.6788,0.0168,0.9,0.1214
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recorded sales,0.1643,0.7765,0.1191,0.6,0.1592
+83,Lead time 1 day,Recorded sales (lower bound),1,Recorded sales,0.1643,0.7765,0.1191,0.6,0.1592
+83,Lead time 2 days,Recorded sales (lower bound),1,Recorded sales,0.1643,0.7765,0.1191,0.6,0.1592
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1663,0.7746,0.1215,0.6,0.1612
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1727,0.768,0.1286,0.6,0.1679
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.165,0.7725,0.117,0.6,0.1599
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1706,0.7525,0.1108,0.7,0.1652
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recorded sales,0.167,0.7707,0.1195,0.6,0.1618
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recorded sales,0.1235,0.7768,0.0297,0.9,0.072
+83,Lead time 1 day,Recorded sales (lower bound),2,Recorded sales,0.1247,0.7878,0.045,0.9,0.0946
+83,Lead time 2 days,Recorded sales (lower bound),2,Recorded sales,0.1247,0.7955,0.0534,0.9,0.1032
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1248,0.7746,0.0302,0.9,0.0732
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1291,0.7669,0.0316,0.9,0.0769
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1252,0.7728,0.0292,0.9,0.0756
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1345,0.7528,0.0282,0.9,0.0944
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recorded sales,0.1308,0.7738,0.0438,0.9,0.0999
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recorded sales,0.1201,0.777,0.0216,0.9,0.0597
+83,Lead time 1 day,Recorded sales (lower bound),3,Recorded sales,0.1201,0.7888,0.0355,0.9,0.0835
+83,Lead time 2 days,Recorded sales (lower bound),3,Recorded sales,0.1208,0.7967,0.0457,0.9,0.0949
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1213,0.7748,0.022,0.9,0.0608
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1255,0.767,0.0229,0.9,0.064
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1219,0.773,0.0213,0.9,0.0657
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1314,0.753,0.0205,0.9,0.0869
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recorded sales,0.1265,0.7748,0.0347,0.9,0.0911
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recovered demand,0.1578,0.7672,0.0974,0.6,0.1532
+83,Lead time 1 day,Recovered demand (proposed method),1,Recovered demand,0.1578,0.7672,0.0974,0.6,0.1532
+83,Lead time 2 days,Recovered demand (proposed method),1,Recovered demand,0.1578,0.7672,0.0974,0.6,0.1532
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1593,0.7658,0.0993,0.6,0.1548
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1646,0.7608,0.1058,0.6,0.1603
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1602,0.7562,0.092,0.6,0.1553
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1706,0.7231,0.0817,0.6,0.1662
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recovered demand,0.1617,0.7549,0.094,0.6,0.1568
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recovered demand,0.1233,0.7674,0.0178,0.9,0.0709
+83,Lead time 1 day,Recovered demand (proposed method),2,Recovered demand,0.1237,0.777,0.0304,0.9,0.0921
+83,Lead time 2 days,Recovered demand (proposed method),2,Recovered demand,0.124,0.7836,0.0387,0.9,0.1011
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1243,0.7657,0.0183,0.9,0.0717
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1279,0.7592,0.0194,0.9,0.0744
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1283,0.7563,0.0168,0.9,0.0823
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1439,0.7232,0.0151,0.9,0.1122
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recovered demand,0.1323,0.7576,0.0285,0.9,0.104
+83,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recovered demand,0.122,0.7675,0.0146,0.9,0.0584
+83,Lead time 1 day,Recovered demand (proposed method),3,Recovered demand,0.1216,0.7774,0.0257,0.9,0.0812
+83,Lead time 2 days,Recovered demand (proposed method),3,Recovered demand,0.1221,0.7841,0.0348,0.9,0.0929
+83,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1229,0.7658,0.0149,0.9,0.059
+83,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1264,0.7593,0.0157,0.9,0.0613
+83,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1272,0.7564,0.014,0.9,0.0755
+83,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.143,0.7233,0.0126,0.9,0.1084
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recovered demand,0.1305,0.7579,0.0244,0.9,0.0981
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recovered demand,0.16,0.8486,0.1657,0.5,0.16
+83,Lead time 1 day,Recorded sales (lower bound),1,Recovered demand,0.16,0.8486,0.1657,0.5,0.16
+83,Lead time 2 days,Recorded sales (lower bound),1,Recovered demand,0.16,0.8486,0.1657,0.5,0.16
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.162,0.8467,0.1678,0.5,0.162
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1693,0.8398,0.1752,0.5,0.1693
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1595,0.8388,0.1583,0.5,0.1595
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1643,0.8068,0.1438,0.5,0.1643
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recovered demand,0.1615,0.8371,0.1605,0.5,0.1615
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recovered demand,0.094,0.849,0.0418,0.8,0.0709
+83,Lead time 1 day,Recorded sales (lower bound),2,Recovered demand,0.0993,0.8626,0.0662,0.7,0.0898
+83,Lead time 2 days,Recorded sales (lower bound),2,Recovered demand,0.1035,0.8726,0.0836,0.7,0.0978
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0954,0.8469,0.0425,0.8,0.072
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.1002,0.8385,0.0443,0.8,0.0752
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0979,0.8391,0.0401,0.8,0.0741
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.1121,0.8071,0.0372,0.8,0.0931
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recovered demand,0.1054,0.8462,0.0631,0.8,0.0939
+83,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recovered demand,0.0887,0.8492,0.0304,0.8,0.0548
+83,Lead time 1 day,Recorded sales (lower bound),3,Recovered demand,0.0921,0.8639,0.0526,0.8,0.0745
+83,Lead time 2 days,Recorded sales (lower bound),3,Recovered demand,0.0974,0.8739,0.0729,0.8,0.0873
+83,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.09,0.8471,0.0309,0.8,0.0557
+83,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0945,0.8387,0.0319,0.8,0.0583
+83,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.093,0.8393,0.0293,0.8,0.0625
+83,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.1078,0.8072,0.0274,0.9,0.0843
+83,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recovered demand,0.0989,0.8473,0.0506,0.8,0.0824
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recorded sales,0.1673,0.7311,0.0824,0.7,0.1553
+90,Lead time 1 day,Recovered demand (proposed method),1,Recorded sales,0.1673,0.7311,0.0824,0.7,0.1553
+90,Lead time 2 days,Recovered demand (proposed method),1,Recorded sales,0.1673,0.7311,0.0824,0.7,0.1553
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.169,0.7294,0.0845,0.7,0.1569
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1739,0.7245,0.0908,0.7,0.1624
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1726,0.7159,0.0788,0.7,0.1605
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recorded sales,0.1838,0.6855,0.072,0.7,0.1719
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recorded sales,0.1743,0.7144,0.081,0.7,0.1621
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recorded sales,0.1397,0.7313,0.0143,0.9,0.0768
+90,Lead time 1 day,Recovered demand (proposed method),2,Recorded sales,0.1393,0.7383,0.0225,0.9,0.1005
+90,Lead time 2 days,Recovered demand (proposed method),2,Recorded sales,0.1382,0.7433,0.0258,0.9,0.1079
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1408,0.7293,0.0147,0.9,0.0778
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1442,0.723,0.0156,0.9,0.0807
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1469,0.7161,0.0137,0.9,0.0917
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recorded sales,0.1616,0.6856,0.0128,0.9,0.1193
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recorded sales,0.1507,0.714,0.021,0.9,0.1149
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recorded sales,0.1387,0.7313,0.0119,0.9,0.0709
+90,Lead time 1 day,Recovered demand (proposed method),3,Recorded sales,0.1377,0.7385,0.0185,0.9,0.0947
+90,Lead time 2 days,Recovered demand (proposed method),3,Recorded sales,0.1364,0.7436,0.0217,0.9,0.1035
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1398,0.7294,0.0122,0.9,0.0717
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1432,0.7231,0.0128,0.9,0.0742
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.146,0.7162,0.0114,0.9,0.0873
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recorded sales,0.1609,0.6857,0.0107,0.9,0.1163
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recorded sales,0.1492,0.7142,0.0173,0.9,0.1106
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recorded sales,0.1604,0.8142,0.1422,0.5,0.1604
+90,Lead time 1 day,Recorded sales (lower bound),1,Recorded sales,0.1604,0.8142,0.1422,0.5,0.1604
+90,Lead time 2 days,Recorded sales (lower bound),1,Recorded sales,0.1604,0.8142,0.1422,0.5,0.1604
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1626,0.8119,0.1446,0.5,0.1626
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1697,0.8049,0.152,0.5,0.1697
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1642,0.7987,0.1373,0.6,0.1639
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recorded sales,0.1744,0.7656,0.13,0.6,0.1731
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recorded sales,0.1665,0.7966,0.1399,0.6,0.1661
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recorded sales,0.1085,0.8145,0.0372,0.9,0.0719
+90,Lead time 1 day,Recorded sales (lower bound),2,Recorded sales,0.1119,0.8253,0.0561,0.9,0.0923
+90,Lead time 2 days,Recorded sales (lower bound),2,Recorded sales,0.1116,0.8339,0.064,0.9,0.097
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.11,0.812,0.0379,0.9,0.073
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1146,0.8036,0.0392,0.9,0.0763
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.1156,0.799,0.0364,0.9,0.0817
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recorded sales,0.131,0.7659,0.0352,0.9,0.1038
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recorded sales,0.1216,0.8023,0.0536,0.9,0.1015
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recorded sales,0.1045,0.8148,0.0282,0.9,0.0574
+90,Lead time 1 day,Recorded sales (lower bound),3,Recorded sales,0.1067,0.8262,0.0457,0.9,0.079
+90,Lead time 2 days,Recorded sales (lower bound),3,Recorded sales,0.1068,0.8349,0.0549,0.9,0.0864
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1059,0.8122,0.0287,0.9,0.0583
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1103,0.8039,0.0295,0.9,0.061
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1117,0.7992,0.0276,0.9,0.0701
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recorded sales,0.1275,0.766,0.0267,0.9,0.0952
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recorded sales,0.1167,0.8032,0.0435,0.9,0.0908
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),1,Recovered demand,0.148,0.8096,0.1153,0.5,0.148
+90,Lead time 1 day,Recovered demand (proposed method),1,Recovered demand,0.148,0.8096,0.1153,0.5,0.148
+90,Lead time 2 days,Recovered demand (proposed method),1,Recovered demand,0.148,0.8096,0.1153,0.5,0.148
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1498,0.8081,0.1175,0.5,0.1498
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1553,0.8018,0.1229,0.5,0.1553
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1545,0.7829,0.105,0.6,0.1543
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),1,Recovered demand,0.1684,0.7386,0.0927,0.6,0.1675
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),1,Recovered demand,0.1562,0.7817,0.1074,0.6,0.156
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),2,Recovered demand,0.1037,0.8097,0.0206,0.8,0.0661
+90,Lead time 1 day,Recovered demand (proposed method),2,Recovered demand,0.1042,0.82,0.0335,0.8,0.0843
+90,Lead time 2 days,Recovered demand (proposed method),2,Recovered demand,0.1036,0.8276,0.0403,0.8,0.0884
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1048,0.8078,0.021,0.8,0.067
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1087,0.8006,0.0221,0.8,0.0697
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1161,0.783,0.019,0.9,0.0849
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),2,Recovered demand,0.1371,0.7387,0.0172,0.9,0.116
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),2,Recovered demand,0.119,0.7865,0.0302,0.9,0.1001
+90,"Base case (zero lead time, no constraints)",Recovered demand (proposed method),3,Recovered demand,0.1023,0.8097,0.0174,0.9,0.054
+90,Lead time 1 day,Recovered demand (proposed method),3,Recovered demand,0.1017,0.8203,0.0281,0.9,0.0722
+90,Lead time 2 days,Recovered demand (proposed method),3,Recovered demand,0.1009,0.8281,0.0348,0.9,0.0778
+90,Case pack 25% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1034,0.8078,0.0177,0.9,0.0546
+90,Case pack 50% of mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1072,0.8007,0.0184,0.9,0.0564
+90,Shelf capacity 2.0 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1149,0.783,0.016,0.9,0.0773
+90,Shelf capacity 1.5 x mean daily sales,Recovered demand (proposed method),3,Recovered demand,0.1361,0.7388,0.0146,0.9,0.1116
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recovered demand (proposed method),3,Recovered demand,0.1168,0.7869,0.0253,0.9,0.0928
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),1,Recovered demand,0.1647,0.8804,0.1924,0.4,0.1596
+90,Lead time 1 day,Recorded sales (lower bound),1,Recovered demand,0.1647,0.8804,0.1924,0.4,0.1596
+90,Lead time 2 days,Recorded sales (lower bound),1,Recovered demand,0.1647,0.8804,0.1924,0.4,0.1596
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1669,0.8786,0.1946,0.4,0.162
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1738,0.8708,0.2004,0.4,0.1687
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1655,0.8556,0.179,0.4,0.1629
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),1,Recovered demand,0.1738,0.8111,0.1636,0.4,0.1729
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),1,Recovered demand,0.1677,0.8539,0.1814,0.4,0.1652
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),2,Recovered demand,0.0839,0.8807,0.0521,0.7,0.0695
+90,Lead time 1 day,Recorded sales (lower bound),2,Recovered demand,0.093,0.8932,0.0814,0.6,0.0895
+90,Lead time 2 days,Recorded sales (lower bound),2,Recovered demand,0.0977,0.903,0.0983,0.6,0.0958
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0852,0.8785,0.0527,0.7,0.0707
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.09,0.87,0.0544,0.7,0.0748
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.0943,0.8558,0.0493,0.7,0.0809
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),2,Recovered demand,0.1139,0.8113,0.046,0.7,0.1038
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),2,Recovered demand,0.1033,0.8641,0.0757,0.7,0.0984
+90,"Base case (zero lead time, no constraints)",Recorded sales (lower bound),3,Recovered demand,0.0775,0.8809,0.0392,0.8,0.0552
+90,Lead time 1 day,Recorded sales (lower bound),3,Recovered demand,0.0846,0.8942,0.0661,0.8,0.076
+90,Lead time 2 days,Recorded sales (lower bound),3,Recovered demand,0.0899,0.904,0.0849,0.7,0.0852
+90,Case pack 25% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0788,0.8786,0.0396,0.8,0.056
+90,Case pack 50% of mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0834,0.8702,0.0407,0.8,0.0583
+90,Shelf capacity 2.0 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.0885,0.856,0.0371,0.8,0.0689
+90,Shelf capacity 1.5 x mean daily sales,Recorded sales (lower bound),3,Recovered demand,0.1089,0.8115,0.0348,0.8,0.0945
+90,"Combined: lead time 1 day, pack 25%, capacity 2.0x",Recorded sales (lower bound),3,Recovered demand,0.0958,0.8651,0.0616,0.8,0.0867

@@ -1,0 +1,16 @@
+method,condition,days,WAPE,bias
+Shrunk series profile (proposed),All validation days,491908,0.2099,-0.0099
+Shrunk series profile (proposed),Weekday (Mon-Fri),352312,0.212,-0.0198
+Shrunk series profile (proposed),Weekend (Sat-Sun),139596,0.2057,0.0103
+Shrunk series profile (proposed),No promotion,312351,0.2112,-0.0058
+Shrunk series profile (proposed),Promotion day,179557,0.2078,-0.0167
+"Shrunk profile, separate weekday/weekend",All validation days,491908,0.2085,-0.0058
+"Shrunk profile, separate weekday/weekend",Weekday (Mon-Fri),352312,0.2145,-0.0034
+"Shrunk profile, separate weekday/weekend",Weekend (Sat-Sun),139596,0.1961,-0.0107
+"Shrunk profile, separate weekday/weekend",No promotion,312351,0.2097,-0.0012
+"Shrunk profile, separate weekday/weekend",Promotion day,179557,0.2066,-0.0134
+"Shrunk profile, separate promotion/no promotion",All validation days,491908,0.2104,-0.0095
+"Shrunk profile, separate promotion/no promotion",Weekday (Mon-Fri),352312,0.2122,-0.0194
+"Shrunk profile, separate promotion/no promotion",Weekend (Sat-Sun),139596,0.2068,0.0107
+"Shrunk profile, separate promotion/no promotion",No promotion,312351,0.2115,-0.0054
+"Shrunk profile, separate promotion/no promotion",Promotion day,179557,0.2086,-0.0164

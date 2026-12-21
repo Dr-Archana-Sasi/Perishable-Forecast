@@ -1,0 +1,6 @@
+comparison,series,median_TV_distance,median_TV_random_split,mean_TV_distance,mean_TV_random_split,share_series_distance_below_random,WAPE,bias,days
+Early (days 1-45) vs late (days 46-90),44523,0.2267,0.2226,0.2327,0.2286,0.4716,,,
+Weekday vs weekend,34033,0.2474,0.2382,0.2533,0.2452,0.4283,,,
+No promotion vs promotion,17057,0.2376,0.2348,0.2443,0.2419,0.4797,,,
+Recovery of late validation days: Profile from all estimation days (days 1-90),49090,,,,,,0.2041,-0.0098,261435.0
+Recovery of late validation days: Profile from early days only (days 1-45),49090,,,,,,0.2068,-0.0085,261435.0

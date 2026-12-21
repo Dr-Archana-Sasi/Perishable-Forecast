@@ -51,7 +51,12 @@ Colab CPU runtime (2 cores, 12 GB RAM).
 | 5. Inventory simulation | `python src/inventory_sim.py` | ~1 min | Tables T11–T14, Figures F9–F10 |
 | 6. Recovery robustness | `python src/recovery_robustness.py` | ~2 min | Tables T15–T16, Figure F11 |
 | 7. Rolling-origin backtest | `python src/backtest.py` | ~2.5 h (resumable) | Tables T17–T19, Figure F12 |
-| 8. Record software versions | `python src/record_environment.py` | seconds | `results/environment.txt` |
+| 8. Additional recovery validation | `python src/revision_recovery.py` | ~5 min | Tables R1–R4, Figure R1 |
+| 9. Additional forecast and replenishment analyses | `python src/revision_forecast_inventory.py` | ~7 min | Tables R5–R10, Figures R2–R3 |
+| 10. Record software versions | `python src/record_environment.py` | seconds | `results/environment.txt` |
+
+Steps 8 and 9 were added in version 1.2.0 (journal revision). They use the
+outputs of steps 3, 4 and 7 and do not refit any model.
 
 `src/eda.py`, `src/recover_demand.py` and `src/forecast.py` accept
 `--sample-series N` for a quick check on a random subset of N series. The
@@ -79,7 +84,21 @@ deterministic mode. The versions used for the paper are in `results/environment.
 | T14 | Lowest cost per forecast set with its best ordering level |
 | T15, T16 | Recovery compared with alternative methods; sensitivity to k, tau and window |
 | T17–T19 | Rolling-origin backtest over four test weeks: accuracy, summary, replenishment |
-| F1–F12 | Figures as listed in the scripts' headers |
+| R1 | Recovery accuracy by condition (weekday/weekend, promotion, holiday, discount, period, demand intensity) |
+| R2 | Recovery with conditional intraday profiles (weekday/weekend, promotion) |
+| R3 | Stability of intraday profiles; recovery of late days with early-period profiles |
+| R4 | Validation with endogenous stockouts (sell-out when cumulative demand exceeds stock) |
+| R5, R6 | Calibration at every quantile level, interval coverage and calibration error |
+| R7, R7b | Results by product volume and stockout frequency (mean over weeks; per week with Wilcoxon tests) |
+| R8 | Replenishment evaluations independent of the recovery method (stockout-free days, alternative recovery methods, ordering level chosen on the previous week) |
+| R9 | Replenishment with lead times, case packs and shelf capacity |
+| R10 | Results by city and first-level product category |
+| F1–F12, R1–R3 | Figures as listed in the scripts' headers |
+
+## Version history
+
+- 1.2.0 – Additional analyses for the journal revision (steps 8 and 9).
+- 1.1.0 – Rolling-origin backtest and recovery robustness analyses.
 
 ## Repository structure
 
@@ -94,7 +113,9 @@ src/
   inventory_sim.py      step 5
   recovery_robustness.py step 6
   backtest.py           step 7
-  record_environment.py step 8
+  revision_recovery.py  step 8
+  revision_forecast_inventory.py  step 9
+  record_environment.py step 10
 notebooks/
   run_pipeline.ipynb    runs all steps in Google Colab
 data/                   created when the data is downloaded (not tracked)
@@ -112,8 +133,3 @@ See `CITATION.cff`. Please also cite the dataset:
 ## License
 
 Code: MIT (see `LICENSE`). Dataset: CC BY 4.0, by its authors.
-
-
-[![DOI](https://zenodo.org/badge/1408493099.svg)]
-(https://doi.org/10.5281/zenodo.23363093)
-
